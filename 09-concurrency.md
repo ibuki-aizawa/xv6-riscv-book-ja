@@ -1,6 +1,6 @@
 > xv6: a simple, Unix-like teaching operating system の非公式日本語訳。Copyright (c) 2006-2024 Russ Cox, Frans Kaashoek, and Robert Morris, Massachusetts Institute of Technology。ライセンスは [LICENSE](https://github.com/ibuki-aizawa/xv6-riscv-book-ja/blob/main/LICENSE) を参照。
 
-[← 前へ](08-file-system.md) | [目次](README.md) | [次へ →](10-summary.md)
+[← 前へ](08-file-system.md) | [目次](./) | [次へ →](10-summary.md)
 
 # 第 9 章 並行性再訪
 
@@ -53,4 +53,4 @@ xv6 のパイプは、かなり良好な並列性の例である。各パイプ�
 
 ---
 
-[← 前へ](08-file-system.md) | [目次](README.md) | [次へ →](10-summary.md)
+[← 前へ](08-file-system.md) | [目次](./) | [次へ →](10-summary.md)

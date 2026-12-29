@@ -1,6 +1,6 @@
 > xv6: a simple, Unix-like teaching operating system の非公式日本語訳。Copyright (c) 2006-2024 Russ Cox, Frans Kaashoek, and Robert Morris, Massachusetts Institute of Technology。ライセンスは [LICENSE](https://github.com/ibuki-aizawa/xv6-riscv-book-ja/blob/main/LICENSE) を参照。
 
-[← 前へ](06-locking.md) | [目次](README.md) | [次へ →](08-file-system.md)
+[← 前へ](06-locking.md) | [目次](./) | [次へ →](08-file-system.md)
 
 # 第 7 章 スケジューリング
 
@@ -254,4 +254,4 @@ xv6 の `kill` のサポートは完全に満足のいくものではない。�
 
 ---
 
-[← 前へ](06-locking.md) | [目次](README.md) | [次へ →](08-file-system.md)
+[← 前へ](06-locking.md) | [目次](./) | [次へ →](08-file-system.md)

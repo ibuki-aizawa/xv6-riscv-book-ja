@@ -1,6 +1,6 @@
 > xv6: a simple, Unix-like teaching operating system の非公式日本語訳。Copyright (c) 2006-2024 Russ Cox, Frans Kaashoek, and Robert Morris, Massachusetts Institute of Technology。ライセンスは [LICENSE](https://github.com/ibuki-aizawa/xv6-riscv-book-ja/blob/main/LICENSE) を参照。
 
-[← 前へ](05-interrupts.md) | [目次](README.md) | [次へ →](07-scheduling.md)
+[← 前へ](05-interrupts.md) | [目次](./) | [次へ →](07-scheduling.md)
 
 # 第 6 章 ロック
 
@@ -253,4 +253,4 @@ xv6 はそのようなロックを *スリープロック* (sleep-lock) とい�
 
 ---
 
-[← 前へ](05-interrupts.md) | [目次](README.md) | [次へ →](07-scheduling.md)
+[← 前へ](05-interrupts.md) | [目次](./) | [次へ →](07-scheduling.md)

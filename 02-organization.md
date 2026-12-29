@@ -1,6 +1,6 @@
 > xv6: a simple, Unix-like teaching operating system の非公式日本語訳。Copyright (c) 2006-2024 Russ Cox, Frans Kaashoek, and Robert Morris, Massachusetts Institute of Technology。ライセンスは [LICENSE](https://github.com/ibuki-aizawa/xv6-riscv-book-ja/blob/main/LICENSE) を参照。
 
-[← 前へ](01-interfaces.md) | [目次](README.md) | [次へ →](03-page-tables.md)
+[← 前へ](01-interfaces.md) | [目次](./) | [次へ →](03-page-tables.md)
 
 # 第 2 章 オペレーティングシステムの構成
 
@@ -163,4 +163,4 @@ RISC-V コンピュータの電源が入ると、コンピュータは自身を�
 
 ---
 
-[← 前へ](01-interfaces.md) | [目次](README.md) | [次へ →](03-page-tables.md)
+[← 前へ](01-interfaces.md) | [目次](./) | [次へ →](03-page-tables.md)
